@@ -1,12 +1,16 @@
+<p align="center">
+  <img src="assets/banner-github-lucas.png" alt="Lucas Vieira Costa — desenvolvedor e fundador do Avantro" width="100%">
+</p>
+
 # Olá, eu sou o Lucas Vieira Costa
 
 <img src="assets/avantro-logo-email.png" alt="Avantro" width="132">
 
-Sou de Cariacica, Espírito Santo, desenvolvedor e fundador do **Avantro**, uma plataforma de gestão para motoristas particulares e empresas de transporte executivo. Estou construindo o produto com foco em organização, clareza e uma experiência simples para quem trabalha todos os dias com transporte.
+Sou de Cariacica/ES. À noite, trabalho como motorista de aplicativo; no restante do tempo, estudo e construo o **Avantro**, uma plataforma de gestão para motoristas particulares e empresas de transporte executivo. Estou fazendo isso a partir do que vivo na rua todos os dias, com foco em organização, clareza e uma experiência simples para quem trabalha com transporte.
 
 ## Projeto atual
 
-**Avantro** — plataforma em desenvolvimento para apoiar a gestão de motoristas particulares e operações de transporte executivo.
+Estou desenvolvendo o **Avantro** para apoiar a gestão de motoristas particulares e as operações de transporte executivo.
 
 ## Tecnologias
 
@@ -14,7 +18,7 @@ TypeScript · React · Vite · Node.js · NestJS · PostgreSQL · HTML · CSS ·
 
 ## Estudos contínuos
 
-Udemy
+Sigo estudando na Udemy, um passo de cada vez.
 
 ## Contato
 
